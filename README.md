@@ -6,5 +6,6 @@
 ## this is a new operation system
 
 <picture>
-  <img width="409" height="auto" alt="New Project 4" src="https://github.com/user-attachments/assets/56f9ce81-dbee-4db4-911d-a46a45b4df0d" />
+  <img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/29f00c25-9c53-4eb6-bf9c-e52e2f103a8a" />
+
 </picture>
